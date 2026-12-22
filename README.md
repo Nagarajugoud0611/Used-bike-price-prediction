@@ -33,8 +33,8 @@ Train, validation and test errors are very close, so the model is not overfittin
 
 ## Run locally
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/Nagarajugoud0611/Used-bike-price-prediction.git
+cd Used-bike-price-prediction
 pip install -r requirements.txt
 streamlit run app.py
 ```
