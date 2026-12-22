@@ -2,11 +2,13 @@
 
 An end-to-end deep learning project that predicts the resale price (₹) of a used motorcycle using an Artificial Neural Network, with a Streamlit web app for live predictions.
 
+🔗 **Live demo:** [Try the app here](https://used-bike-price-prediction-o8gg7f5xpgmxkft6zqcxdj.streamlit.app/)
+
 ## Features
 - Dataset of **2,50,000** used-bike records (brand, model, age, kms driven, owner type, engine cc, mileage, city, seller type, condition, insurance, ABS, ex-showroom price)
 - Missing-value imputation, MinMax scaling and One-Hot encoding in a single `ColumnTransformer` pipeline (fitted on train data only)
 - Baseline ANN, then hyperparameter tuning with **Optuna**
-- Streamlit app to estimate the price of any bike
+- Streamlit app (deployed on Streamlit Community Cloud) to estimate the price of any bike
 
 ## Results (test set)
 
